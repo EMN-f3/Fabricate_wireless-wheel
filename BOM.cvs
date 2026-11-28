@@ -1,1 +1,9 @@
-t
+item name                     quantity            price(€)            link                                                                                                             
+MPU6050 accelerometer           1                  4.00               https://grobotronics.com/triple-axis-gyroscope-and-accelerometer-imu-mpu6050-soldered-header.html     
+battery                         1                  7.95               https://www.adafruit.com/product/1578
+esp32                           1                  17.50              https://www.adafruit.com/product/5477
+white button                    1                  1.00               https://grobotronics.com/illuminated-push-button-momentary-16mm-white.html       
+red button                      1                  1.00               https://grobotronics.com/illuminated-push-button-momentary-16mm-red.html    
+green button                    1                  1.00               https://grobotronics.com/illuminated-push-button-momentary-16mm-green.html    
+blue button                     1                  1.00               https://grobotronics.com/illuminated-push-button-momentary-16mm-blue.html    
+case print                      1              not sure yet           

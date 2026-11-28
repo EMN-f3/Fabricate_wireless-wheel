@@ -1,9 +1,13 @@
 item name                     quantity            price(€)            link                                                                                                             
 MPU6050 accelerometer           1                  4.00               https://grobotronics.com/triple-axis-gyroscope-and-accelerometer-imu-mpu6050-soldered-header.html     
-battery                         1                  7.95               https://www.adafruit.com/product/1578
-esp32                           1                  17.50              https://www.adafruit.com/product/5477
+battrery holder                 1                  0.80               https://grobotronics.com/3xaa-with-wires-and-switch.html
+batteries                       6                  2.40               https://grobotronics.com/varta-alkaline-longlife-lr6-1.5v-aa-6pack.html
+esp32                           1                  13.60              https://grobotronics.com/waveshare-esp32-s3-development-board.html?variation_id=18355
 white button                    1                  1.00               https://grobotronics.com/illuminated-push-button-momentary-16mm-white.html       
 red button                      1                  1.00               https://grobotronics.com/illuminated-push-button-momentary-16mm-red.html    
 green button                    1                  1.00               https://grobotronics.com/illuminated-push-button-momentary-16mm-green.html    
 blue button                     1                  1.00               https://grobotronics.com/illuminated-push-button-momentary-16mm-blue.html    
-case print                      1              not sure yet           https://github.com/EMN-f3/Fabricate_wireless-wheel/blob/main/CAD/wheel_sketch.FCStd
+case print                      1                  WIP                https://github.com/EMN-f3/Fabricate_wireless-wheel/blob/main/CAD/wheel_sketch.FCStd
+shipping                        -                  2.5
+misc                            -                  6.44               ( 1 for payment subcharges , 5.44 VAT taxes)
+TOTAL                           -                  33.74
